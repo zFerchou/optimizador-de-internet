@@ -11,7 +11,7 @@ Actualmente, la herramienta funciona para un servidor en concreto de **Minecraft
 
 ##  Estado del Proyecto
 > [!IMPORTANT]  
-> El proyecto se encuentra en fase de desarrollo temprano. La configuración actual está optimizada para un servidor específico, pero se están integrando mejoras para hacerlo compatible con cualquier dirección IP.
+> El proyecto se encuentra en fase de desarrollo temprano. La configuración actual está optimizada para un servidor específico (potlounge), pero se están integrando mejoras para hacerlo compatible con cualquier dirección IP.
 
 ##  Roadmap / Próximas mejoras
 - [ ] Implementar interfaz para configuración de IPs personalizadas.
@@ -20,7 +20,6 @@ Actualmente, la herramienta funciona para un servidor en concreto de **Minecraft
 - [ ] Refactorización del código para mayor eficiencia.
 
 ##  Requisitos
-* **Python 3.9** o superior.
 * Permisos de administrador (necesarios para modificar parámetros de red).
 
 ##  Instalación y Uso
