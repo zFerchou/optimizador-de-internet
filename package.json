@@ -1,0 +1,30 @@
+{
+  "name": "mc-ping-optimizer",
+  "version": "1.0.0",
+  "description": "Minecraft Bedrock Ping Optimizer - prioridad inteligente y reducción de jitter",
+  "main": "index.js",
+  "bin": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "pkg . --targets node18-win-x64 --output mc-ping-optimizer.exe"
+  },
+  "keywords": ["minecraft", "ping", "optimizer", "gaming", "bedrock"],
+  "author": "Fernando",
+  "license": "ISC",
+  "dependencies": {
+    "pidusage": "^4.0.1",
+    "ping": "^1.0.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "scripts": [
+      "index.js",
+      "src/**/*.js"
+    ],
+    "assets": [
+      "src/**/*.js"
+    ]
+  }
+}
